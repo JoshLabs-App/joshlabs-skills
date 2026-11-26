@@ -1,0 +1,7 @@
+interface:
+  display_name: "Local TTS"
+  short_description: "本地 Kokoro 批量文字转配音（m4a + manifest）"
+  default_prompt: "Use $local-tts to turn app text (dialogue lines, words, prompts) into voice audio: run scripts/tts against the shared ~/.venv-tts Kokoro setup, assign one fixed voice per character from references/voices.md (gender must match the character), write the text→file manifest, and follow references/playback.md for bundling, hosting (Range-capable storage such as R2) and playback."
+
+policy:
+  allow_implicit_invocation: true

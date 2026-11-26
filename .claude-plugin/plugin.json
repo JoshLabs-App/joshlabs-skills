@@ -1,0 +1,7 @@
+{
+  "name": "joshlabs-skills",
+  "version": "0.1.0",
+  "description": "Animated AI companion avatars, offline Apple Silicon TTS, and focused input-UX rules for coding agents.",
+  "author": { "name": "JoshLabs" },
+  "license": "MIT"
+}

@@ -1,0 +1,99 @@
+{
+  "skill": "companion-avatar",
+  "root": "./presets",
+  "builderScript": "./scripts/build_companion_pack.py",
+  "webIntegrationGuide": "./examples/web-three-state-avatar.md",
+  "presets": [
+    {
+      "code": "I",
+      "id": "I-frosted-jade-spirit",
+      "name": "磨砂羊脂白玉紫光灵珠",
+      "material": "温润哑光羊脂白玉外壳 + 紫水晶/薰衣草内透微光",
+      "dir": "./presets/I-frosted-jade-spirit",
+      "files": {
+        "idleWebp": "I-frosted-jade-spirit-idle.webp",
+        "workingWebp": "I-frosted-jade-spirit-working.webp",
+        "wavingWebp": "I-frosted-jade-spirit-waving.webp",
+        "avatarPng320": "I-frosted-jade-spirit-avatar.png",
+        "workingPng320": "I-frosted-jade-spirit-working.png",
+        "qaSheetPng": "I-frosted-jade-spirit-qa-sheet.png"
+      }
+    },
+    {
+      "code": "J",
+      "id": "J-curly-teddy-cub",
+      "name": "焦糖麦芽微卷毛泰迪小熊",
+      "material": "手工微卷毛绒质感",
+      "dir": "./presets/J-curly-teddy-cub",
+      "files": {
+        "idleWebp": "J-curly-teddy-cub-idle.webp",
+        "workingWebp": "J-curly-teddy-cub-working.webp",
+        "wavingWebp": "J-curly-teddy-cub-waving.webp",
+        "avatarPng320": "J-curly-teddy-cub-avatar.png",
+        "workingPng320": "J-curly-teddy-cub-working.png",
+        "qaSheetPng": "J-curly-teddy-cub-qa-sheet.png"
+      }
+    },
+    {
+      "code": "G",
+      "id": "G-silky-plush-kitten",
+      "name": "奶油橘白招财折耳小猫",
+      "material": "极软兔绒贴布工艺",
+      "dir": "./presets/G-silky-plush-kitten",
+      "files": {
+        "idleWebp": "G-silky-plush-kitten-idle.webp",
+        "workingWebp": "G-silky-plush-kitten-working.webp",
+        "wavingWebp": "G-silky-plush-kitten-waving.webp",
+        "avatarPng320": "G-silky-plush-kitten-avatar.png",
+        "workingPng320": "G-silky-plush-kitten-working.png",
+        "qaSheetPng": "G-silky-plush-kitten-qa-sheet.png"
+      }
+    },
+    {
+      "code": "D",
+      "id": "D-nordic-porcelain-bot",
+      "name": "北欧白瓷配浅枫木小机器人",
+      "material": "哑光白瓷外壳 + 天然浅枫木耳盖 + 微表情深色面罩",
+      "dir": "./presets/D-nordic-porcelain-bot",
+      "files": {
+        "idleWebp": "D-nordic-porcelain-bot-idle.webp",
+        "workingWebp": "D-nordic-porcelain-bot-working.webp",
+        "wavingWebp": "D-nordic-porcelain-bot-waving.webp",
+        "avatarPng320": "D-nordic-porcelain-bot-avatar.png",
+        "workingPng320": "D-nordic-porcelain-bot-working.png",
+        "qaSheetPng": "D-nordic-porcelain-bot-qa-sheet.png"
+      }
+    },
+    {
+      "code": "B",
+      "id": "B-matte-vinyl-shiba",
+      "name": "潮玩磨砂软胶微笑小柴犬",
+      "material": "潮玩哑光肤感软胶",
+      "dir": "./presets/B-matte-vinyl-shiba",
+      "files": {
+        "idleWebp": "B-matte-vinyl-shiba-idle.webp",
+        "workingWebp": "B-matte-vinyl-shiba-working.webp",
+        "wavingWebp": "B-matte-vinyl-shiba-waving.webp",
+        "avatarPng320": "B-matte-vinyl-shiba-avatar.png",
+        "workingPng320": "B-matte-vinyl-shiba-working.png",
+        "qaSheetPng": "B-matte-vinyl-shiba-qa-sheet.png"
+      }
+    },
+    {
+      "code": "A",
+      "id": "A-needle-felt-owl",
+      "name": "手工针毡羊毛小猫头鹰",
+      "material": "粗纺戳戳乐羊毛纤维质感",
+      "dir": "./presets/A-needle-felt-owl",
+      "files": {
+        "idleWebp": "A-needle-felt-owl-idle.webp",
+        "workingWebp": "A-needle-felt-owl-working.webp",
+        "wavingWebp": "A-needle-felt-owl-waving.webp",
+        "avatarPng320": "A-needle-felt-owl-avatar.png",
+        "workingPng320": "A-needle-felt-owl-working.png",
+        "qaSheetPng": "A-needle-felt-owl-qa-sheet.png"
+      }
+    }
+  ],
+  "note": "Icons and 1024px source images are not shipped to keep the repo small; regenerate icons with scripts/build_companion_pack.py --app-icons."
+}

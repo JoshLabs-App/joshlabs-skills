@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+# 找到 TTS 用的 python，把参数原样交给 tts_batch.py。
+# 顺序：$TTS_PYTHON → ~/.venv-tts → 从当前目录向上找 scripts/.venv-tts。
+set -euo pipefail
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+PY="${TTS_PYTHON:-}"
+if [ -z "$PY" ] && [ -x "$HOME/.venv-tts/bin/python" ]; then
+  PY="$HOME/.venv-tts/bin/python"
+fi
+if [ -z "$PY" ]; then
+  d="$PWD"
+  while [ "$d" != "/" ]; do
+    if [ -x "$d/scripts/.venv-tts/bin/python" ]; then PY="$d/scripts/.venv-tts/bin/python"; break; fi
+    d="$(dirname "$d")"
+  done
+fi
+[ -n "$PY" ] || { echo "没有 TTS 环境，先跑：bash $HERE/setup.sh" >&2; exit 1; }
+exec "$PY" "$HERE/tts_batch.py" "$@"

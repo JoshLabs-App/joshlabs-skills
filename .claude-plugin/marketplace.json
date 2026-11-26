@@ -1,0 +1,16 @@
+{
+  "name": "joshlabs-skills",
+  "owner": {
+    "name": "JoshLabs"
+  },
+  "metadata": {
+    "description": "Production-tested agent skills from JoshLabs."
+  },
+  "plugins": [
+    {
+      "name": "joshlabs-skills",
+      "source": "./",
+      "description": "Animated AI companion avatars, offline Apple Silicon TTS, and focused input-UX rules for coding agents."
+    }
+  ]
+}
