@@ -2,7 +2,7 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-Battle-tested **Agent Skills** for Claude Code, Codex and any agent that reads `SKILL.md`. These skills come out of a small studio shipping real apps across Web, iOS and Android, and each one has been used in production.
+Battle-tested **Agent Skills** for Claude Code, Codex and any agent that reads `SKILL.md`. Built by the **JoshLabs team** while shipping real apps across Web, iOS and Android, and each one has been used in production.
 
 <table>
 <tr>

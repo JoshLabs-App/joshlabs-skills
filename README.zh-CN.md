@@ -2,7 +2,7 @@
 
 [English](README.md) · **简体中文**
 
-一组可直接用在 Claude Code、Codex 以及任何读取 `SKILL.md` 的 AI 代理里的 **Agent Skills（技能）**。它们来自一个小团队同时开发 Web、iOS、Android 多款真实 App 的日常工作，每个都在正式项目里跑过。
+一组可直接用在 Claude Code、Codex 以及任何读取 `SKILL.md` 的 AI 代理里的 **Agent Skills（技能）**。由 **JoshLabs 团队**出品，来自我们开发 Web、iOS、Android 多款真实 App 的日常工作，每个都在正式项目里跑过。
 
 <table>
 <tr>
