@@ -1,9 +1,8 @@
 ---
 name: companion-avatar
 description: >-
-  Create a multi-state animated AI companion avatar (idle / working / waving loops as Animated WebP) plus full PWA / iOS / Android app icons for any app, with identity locked from one AI master image.
-  为任意 App 创建与合成多状态动态 AI 同伴头像与全端桌面图标（AI 母本锁死身份 + 图生图关键姿态 +
-  Python 2.5D 物理网格无缝循环合成 + Animated WebP 240ms 叠化状态机）。当用户提到“做个动态头像”“AI 同事形象”“做待机/工作动画”“生成吉祥物多套风格提案”或为新项目定制同伴角色时使用。
+  为任意 App 创建与合成 Muse 级多状态动态 AI 同伴头像与全端桌面图标（AI 母本锁死身份 + 图生图关键姿态 +
+  Python 2.5D 物理网格无缝循环合成 + Animated WebP 240ms 叠化状态机）。当用户提到“做个动态头像”“AI 同事形象”“像 Muse 一样的待机/工作动画”“生成吉祥物多套风格提案”或为新项目定制同伴角色时使用。
 ---
 
 # Companion Avatar — 多状态动态 AI 同伴头像与桌面图标通用技能
@@ -20,12 +19,12 @@ description: >-
 ## 标准四步工作流
 
 ### 第 1 步：确定材质风格与角色提案（多方案对比时先出母本提案）
-阅读 [材质与角色预设提示词库](./references/style-presets-and-prompts.md) 与机器可读目录索引 [presets/manifest.json](./presets/manifest.json)，可直接复用 `./presets/` 下已精选编译好的 **6 套官方开箱即用成品包（`I / J / G / D / B / A`，均含三态 `20fps` 动态 `WebP`、全端桌面图标及 `1024×1024` 原始高清母本 `*-source-idle-1024.jpg`）**，或按 13 种防恐怖谷高级材质生成新角色提案：
+阅读 [材质与角色预设提示词库](./references/style-presets-and-prompts.md) 与机器可读目录索引 [presets/manifest.json](./presets/manifest.json)，可直接复用 `./presets/` 下已精选编译好的 **6 套官方开箱即用成品包（全项目统一默认智能头像为 `D` 白瓷机器人；顺序 `D / I / J / G / B / A`，均含笔记本刚性锁死零形变的三态 `20fps` 全关键帧动态 `WebP`、全端桌面图标及 `1024×1024` 原始高清母本）**，或按 13 种防恐怖谷高级材质生成新角色提案：
+- **`D` · 北欧白瓷配浅枫木小机器人（全项目默认首选）**（`D-nordic-porcelain-bot`）：哑光白瓷外壳 + 天然浅枫木耳盖 + 微表情深色面罩，工作态笔记本 100% 刚性锁死不动。
 - **`I` · 磨砂羊脂白玉紫光灵珠**（`I-frosted-jade-spirit`）：温润哑光羊脂白玉外壳内透梦幻紫水晶/薰衣草微光（严禁混入黄光），极简克制。
-- **`J` · 焦糖麦芽微卷毛泰迪小熊**（`J-curly-teddy-cub`）：手工微卷毛绒质感，纯白底与桌面高对比暖色经典款。
-- **`G` · 奶油橘白招财折耳小猫**（`G-silky-plush-kitten`）：极软兔绒贴布工艺，招财灵动小掌柜。
-- **`D` · 北欧白瓷配浅枫木小机器人**（`D-nordic-porcelain-bot`）：哑光白瓷外壳 + 天然浅枫木耳盖 + 微表情深色面罩。
-- **`B` · 潮玩哑光丝滑软胶小柴犬**（`B-matte-vinyl-shiba`）：潮玩哑光肤感软胶，忠诚元气。
+- **`J` · 焦糖麦芽微卷毛泰迪小熊**（`J-curly-teddy-cub`）：Steiff 手工微卷毛绒质感，纯白底与桌面高对比暖色经典款。
+- **`G` · 奶油橘白招财折耳小猫**（`G-silky-plush-kitten`）：Jellycat 极软兔绒贴布工艺，招财灵动小掌柜。
+- **`B` · 潮玩哑光丝滑软胶小柴犬**（`B-matte-vinyl-shiba`）：POP MART 哑光肤感软胶，忠诚元气。
 - **`A` · 手作粗纺针毡羊毛小猫头鹰**（`A-needle-felt-owl`）：手工戳戳乐羊毛纤维质感，博学沉稳。
 
 > **硬约束**：所有母本提示词必须要求 **纯平 `#FFFFFF` 背景、胸口以上居中构图、头顶与两侧留足安全白边**，以便完美内切进 `82dp` 圆形头像窗且旋转微倾不裁边。
@@ -40,7 +39,7 @@ description: >-
 调用内置脚本 [build_companion_pack.py](./scripts/build_companion_pack.py)（依赖本机 `python3`、`Pillow`、`numpy`、`cwebp`、`img2webp`）：
 
 ```bash
-python3 scripts/build_companion_pack.py \
+python3 /Users/joshua/Desktop/APP/skills/companion-avatar/scripts/build_companion_pack.py \
   --idle /path/to/idle_base.jpg \
   --working /path/to/working_base.jpg \
   --waving /path/to/waving_base.jpg \
@@ -60,6 +59,3 @@ python3 scripts/build_companion_pack.py \
 参照 [前端三态叠化与双行胶囊模板](./examples/web-three-state-avatar.md) 接入宿主工程：
 - 所有颜色统一引用宿主 `tokens.css`（遵守全局风格硬代码门禁，零野生 `#hex`）；
 - 所有状态切换定时器在 JS 中调用 `timer?.unref?.()`，避免阻塞 Node 无浏览器集成测试退出。
-
-> 仓库里的预设只附动态 WebP、头像 PNG 和 QA 检查图；全套 App 图标与 1024 源图为控制体积未附带，需要时用 `--app-icons` 一键重新生成。
-> Presets ship only the animated WebPs, avatar PNGs and QA sheets. Run the builder with `--app-icons` to regenerate the full icon set.
